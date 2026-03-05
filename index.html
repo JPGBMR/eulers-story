@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Euler's Amazing Number e</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navigation">
+    <div class="nav-container">
+      <a href="#intro" class="nav-link">What is e?</a>
+      <a href="#magic-bank" class="nav-link">The Magic Bank</a>
+      <a href="#diagram" class="nav-link">See the Growth</a>
+      <a href="#real-life" class="nav-link">Real Life</a>
+      <a href="#quiz" class="nav-link">Quiz Time!</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Euler's Amazing Number <span class="highlight">e</span></h1>
+      <p class="hero-subtitle">Discover the magic number that's everywhere in nature!</p>
+      <div class="e-display" id="e-counter">
+        <span class="e-label">e ≈ </span>
+        <span class="e-value">2.71828...</span>
+      </div>
+      <a href="#intro" class="scroll-down">↓ Scroll to explore</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="intro" class="section fade-section">
+      <div class="container">
+        <h2>What is this number <span class="highlight">e</span>?</h2>
+        <p class="intro-text">
+          Imagine you found a magic bank that gives you <strong>100% interest</strong> in just one year! 
+          If you deposit $1, you'd have $2 after one year. Not bad, right?
+        </p>
+        <p class="intro-text">
+          But what if the bank let you take out your money and put it back in more often? 
+          Like every 6 months? Or every month? Or every day? 
+          <strong>The more often you compound, the more money you make!</strong>
+        </p>
+        <p class="intro-text highlight-box">
+          The number <strong>e (≈ 2.71828)</strong> is what you get when you compound interest 
+          <em>infinitely many times</em> per year. It's the maximum possible growth!
+        </p>
+      </div>
+    </section>
+
+    <section id="magic-bank" class="section alt-section fade-section">
+      <div class="container">
+        <h2>🏦 The Magic Bank Story</h2>
+        <div class="story-card">
+          <p>
+            Once upon a time, there was a curious student named Maya who discovered a very special bank. 
+            The sign outside read: <strong>"100% Interest - Compounded Any Way You Like!"</strong>
+          </p>
+          <p>
+            Maya had exactly <strong>$1</strong> to put in the bank. "What if I take my money out and put it 
+            back in halfway through the year?" she wondered. "Would I get more money?"
+          </p>
+          <p>
+            <strong>Yearly (once a year):</strong> $1 → $2 (You double your money!) <br>
+            <strong>Twice a year:</strong> $1 → $2.25 (Even better!) <br>
+            <strong>Monthly:</strong> $1 → $2.613 (Wow!) <br>
+            <strong>Daily:</strong> $1 → $2.714 (Getting closer to something special...)
+          </p>
+          <p>
+            Maya kept increasing how often she compounded... and she noticed something amazing. 
+            No matter how many times she compounded, the number never went above <strong>2.71828...</strong>
+          </p>
+          <p class="story-ending">
+            That number is called <strong>e</strong>, named after the mathematician <em>Leonhard Euler</em> 
+            who first discovered it. It's like a mathematical speed limit for growth!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="diagram" class="section fade-section">
+      <div class="container">
+        <h2>📊 See the Growth!</h2>
+        <p class="section-intro">Watch how $1 grows with different compounding methods:</p>
+        
+        <div class="chart-container">
+          <div class="chart-bars">
+            <div class="bar-group">
+              <div class="bar" data-value="2" style="--target-height: 74%;">
+                <span class="bar-value">$2.00</span>
+              </div>
+              <span class="bar-label">Yearly</span>
+            </div>
+            <div class="bar-group">
+              <div class="bar" data-value="2.25" style="--target-height: 83%;">
+                <span class="bar-value">$2.25</span>
+              </div>
+              <span class="bar-label">Semi-yearly</span>
+            </div>
+            <div class="bar-group">
+              <div class="bar" data-value="2.44" style="--target-height: 90%;">
+                <span class="bar-value">$2.44</span>
+              </div>
+              <span class="bar-label">Quarterly</span>
+            </div>
+            <div class="bar-group">
+              <div class="bar" data-value="2.61" style="--target-height: 96%;">
+                <span class="bar-value">$2.61</span>
+              </div>
+              <span class="bar-label">Monthly</span>
+            </div>
+            <div class="bar-group">
+              <div class="bar" data-value="2.71" style="--target-height: 100%;">
+                <span class="bar-value">$2.71</span>
+              </div>
+              <span class="bar-label">Daily</span>
+            </div>
+            <div class="bar-group highlight-bar">
+              <div class="bar" data-value="2.718" style="--target-height: 100%;">
+                <span class="bar-value">$2.718...</span>
+              </div>
+              <span class="bar-label">Continuous!</span>
+            </div>
+          </div>
+          <div class="chart-axis">
+            <span class="axis-label">$0</span>
+            <span class="axis-label">$1</span>
+            <span class="axis-label">$2</span>
+            <span class="axis-label">$3</span>
+          </div>
+        </div>
+
+        <div class="formula-box">
+          <p>As the number of compounding periods gets <strong>infinitely large</strong>, we get:</p>
+          <div class="formula">lim<sub>n→∞</sub> (1 + 1/n)<sup>n</sup> = <strong>e</strong> ≈ 2.71828...</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="real-life" class="section alt-section fade-section">
+      <div class="container">
+        <h2>🌍 e in Real Life!</h2>
+        <p class="section-intro">This amazing number isn't just in banks — it's everywhere in nature!</p>
+        
+        <div class="examples-grid">
+          <div class="example-card">
+            <div class="example-icon">🐰</div>
+            <h3>Population Growth</h3>
+            <p>
+              Bunny populations, bacteria, and cells all grow the same way! 
+              The more bunnies there are, the more baby bunnies are born each day. 
+              This creates that same "e" growth pattern.
+            </p>
+          </div>
+          <div class="example-card">
+            <div class="example-icon">☢️</div>
+            <h3>Radioactive Decay</h3>
+            <p>
+              Radioactive atoms decay randomly, but over time, the amount left 
+              always follows a pattern involving e. Scientists use e to date 
+              ancient fossils and rocks!
+            </p>
+          </div>
+          <div class="example-card">
+            <div class="example-icon">🌡️</div>
+            <h3>Coffee Cooling</h3>
+            <p>
+              When you pour hot coffee, it cools down at a rate proportional 
+              to how much hotter it is than the room. This is also governed by e!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section fade-section">
+      <div class="container">
+        <h2>🎯 Quiz Time!</h2>
+        <p class="section-intro">Test your knowledge about Euler's number!</p>
+        
+        <div class="quiz-container" id="quiz-container">
+          <div class="quiz-progress">
+            <span>Question <span id="current-q">1</span> of <span id="total-q">3</span></span>
+          </div>
+          
+          <div class="question-box">
+            <h3 id="question-text">Loading question...</h3>
+            <div class="options" id="options-container">
+              <button class="option-btn" data-index="0">Option A</button>
+              <button class="option-btn" data-index="1">Option B</button>
+              <button class="option-btn" data-index="2">Option C</button>
+              <button class="option-btn" data-index="3">Option D</button>
+            </div>
+          </div>
+
+          <div class="feedback" id="feedback">
+            <span class="feedback-text"></span>
+          </div>
+
+          <div class="quiz-nav">
+            <button class="next-btn" id="next-btn" disabled>Next Question →</button>
+          </div>
+        </div>
+
+        <div class="score-container hidden" id="score-container">
+          <div class="score-display">
+            <span class="score-emoji" id="score-emoji">🎉</span>
+            <h3>You scored <span id="score-value">0</span> out of <span id="score-total">3</span>!</h3>
+            <p id="score-message">Great job!</p>
+            <button class="retry-btn" id="retry-btn">Try Again ↺</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <h3>What We Learned</h3>
+      <ul class="summary-list">
+        <li><strong>e ≈ 2.71828...</strong> is a special math number</li>
+        <li>It represents the maximum growth when compounding continuously</li>
+        <li>It's found everywhere in nature — from populations to radiation!</li>
+        <li>Named after Leonhard Euler, one of history's greatest mathematicians</li>
+      </ul>
+      <p class="footer-credit">Made with curiosity and math magic ✨</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
